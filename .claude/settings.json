@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git commit -m ' *)",
+      "Bash(git fetch *)",
+      "Bash(git push *)",
+      "mcp__claude_ai_Vercel__list_teams",
+      "mcp__claude_ai_Vercel__list_projects",
+      "mcp__claude_ai_Vercel__get_project",
+      "mcp__claude_ai_Vercel__list_deployments",
+      "mcp__claude_ai_Vercel__get_deployment",
+      "mcp__claude_ai_Vercel__get_runtime_errors",
+      "mcp__claude_ai_Vercel__web_fetch_vercel_url",
+      "Bash(curl -s -o /tmp/home.html -w \"status: %{http_code}\\\\n\" https://sciencehub-nu.vercel.app/)",
+      "Read(//tmp/**)",
+      "Bash(curl -s -o /dev/null -w \"submit: %{http_code}\\\\n\" https://sciencehub-nu.vercel.app/submit)",
+      "Bash(curl -s -o /dev/null -w \"admin: %{http_code}\\\\n\" https://sciencehub-nu.vercel.app/admin)",
+      "Bash(curl -s -o /dev/null -w \"mypage: %{http_code}\\\\n\" https://sciencehub-nu.vercel.app/mypage)",
+      "Bash(grep -n \"500\" /tmp/home.html | head -5)",
+      "Bash(python3 -c ' *)"
+    ]
+  }
+}
